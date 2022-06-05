@@ -15,3 +15,12 @@ google-oauthlib-tool --scope https://www.googleapis.com/auth/assistant-sdk-proto
 source flask/bin/activate
 python processWebhook.py
 ```
+run the sample. Remember you might have to activate the test app from Dialogflow integration>Action Builder.
+```
+python textinput.py  --device-model-id pi3-1df9f-rosie2.5-ffbuhg --device-id pi3-1df9f-rosie2.5-ffbuhg
+```
+or 
+```
+googlesamples-assistant-pushtotalk --project-id pi3-1df9f --device-id pi3-1df9f-rosie2.5-ffbuhg
+```
+**P.S.** Make sure the right mic is selected. The virtual machine likes to change the default settings for some reasons 
